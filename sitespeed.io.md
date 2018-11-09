@@ -1,0 +1,1 @@
+This is sitespeed.io tool local documentation - extracted from here [link](https://www.sitespeed.io/documentation/sitespeed.io/)
